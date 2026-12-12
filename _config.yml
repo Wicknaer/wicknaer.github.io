@@ -9,6 +9,12 @@ role: "Computer Engineering Student | Security Researcher | AppSec | DevSecOps" 
 url: "https://bahadir-sahin.dev"
 baseurl: ""
 
+# Default social-share image (Open Graph / Twitter) for pages without their own.
+# LinkedIn/Facebook need an absolute PNG or JPG, ideally 1200x630.
+og_image: /posts/images/site-og.png
+twitter:
+  card: summary_large_image
+
 lang: en
 timezone: Europe/Istanbul
 
